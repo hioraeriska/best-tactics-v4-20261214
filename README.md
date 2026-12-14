@@ -1,8 +1,8 @@
 # SUNSPILL KITEWARDENS — Gale Burst
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--turn--based--tactics-ff7a3c)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
-[![license](https://img.shields.io/badge/license-MIT-0e7490)](./LICENSE)
-[![play](https://img.shields.io/badge/play-game%2Findex.html-2ec4a6)](./game/index.html)
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hioraeriska/best-tactics-v4-20261214/rank.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hioraeriska/best-tactics-v4-20261214/reward.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
 
 A bright turn-based tactics game on floating isles. Five kite-sail heroes —
 Juno Vale, Sora Pell, Milo Fen, Vesna Rue and Tam Lark — ride wind lanes,
